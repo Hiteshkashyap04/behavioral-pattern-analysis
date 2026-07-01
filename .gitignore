@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Model artifacts (large — don't commit to git; use Git LFS or HF Hub instead)
+distilbert_emotion/
+*.pkl
+results/
+
+# Data
+balanced_dataset.csv
+test_split.csv
+custom_samples.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env

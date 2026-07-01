@@ -1,0 +1,15 @@
+gradio==5.9.1
+transformers==4.44.2
+torch==2.2.2
+scikit-learn==1.6.1
+textblob
+nltk
+plotly
+wordcloud
+pillow
+numpy==1.26.4
+pandas
+datasets
+joblib
+seaborn
+matplotlib
